@@ -1,0 +1,9 @@
+{
+    "cliente" : {
+        "nome" : "Isaac",
+        "contatos" : {
+            "email": "isaacmacielbe@gmail.com",
+            "telefone" : "85991686713"
+        }
+    }
+}

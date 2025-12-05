@@ -1,0 +1,15 @@
+{
+    "Campanhas de marketing" : [
+        {
+            "plataforma": "Google ads",
+            "cliques": 5000,
+            "alcance": 1585
+        },
+
+        {
+            "plataforma" : "Facebook ads",
+            "cliques" : 2555,
+            "alcance" : 1225
+        }
+    ]
+}
